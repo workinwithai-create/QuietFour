@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuietFour — four-bar quiet desk</title>
+  <meta name="description" content="Four live-instrument bars of deliberate quiet so the next section can slam." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<main>
+  <p class="eyebrow">WorkinWithAI · live chairs</p>
+  <h1>QuietFour</h1>
+  <p class="lead">Four-bar quiet desk. Generators dump full energy into the next section. Session players write four live bars of deliberate quiet — hats off, bass pedal, one chair, half pocket — so the hook can slam. Live piano, upright, nylon, kit, trumpet, violin.</p>
+  <p class="status" id="status">Seating chairs…</p>
+  <div class="controls">
+    <label>BPM <input type="number" id="bpm" min="60" max="180" value="98" /></label>
+    <label>Key <select id="key"><option>A minor</option><option>C major</option><option>E major</option><option>D minor</option><option>G major</option></select></label>
+    <label>Bars <input type="number" id="bars" min="4" max="16" value="12" /></label>
+  </div>
+  <p class="eyebrow">Groove</p>
+  <div class="row" id="grooves"></div>
+  <p class="eyebrow">Quiet</p>
+  <div class="row" id="recipes"></div>
+  <p class="eyebrow">Form · pocket 1–8 · quiet 9–12</p>
+  <div class="bars" id="bars"></div>
+  <h2>Punch list</h2>
+  <pre id="punch"></pre>
+  <div class="exports">
+    <button id="exportWav">Export WAV</button>
+    <button id="exportMid">Export MIDI</button>
+  </div>
+</main>
+<div class="dock">
+  <button id="playA">A · Loop</button>
+  <button id="playB">B · Quiet</button>
+  <button id="play8">8 · Quiet only</button>
+  <button class="ghost" id="stop">Stop</button>
+  <button class="ghost" id="copy">Copy punch</button>
+</div>
+<div id="tap" class="tap">Tap to start audio</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
