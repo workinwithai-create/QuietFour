@@ -37,19 +37,15 @@ QuietFour is the intentional hush that makes the return land.
 - B · Pocket + quiet
 - 8 · Quiet only
 
-## Pricing recommendation
+## Pricing
 
-One-time **$19** on Lemon Squeezy (mirror on Gumroad).
-This is a finite desk, not a cloud meter.
-Do not subscribe.
-Forge Pass stays the recurring cloud bundle ($24/mo).
-
-Best place to sell: Lemon Squeezy as merchant of record (VAT handled), with a Gumroad mirror next to the other live-chair desks. Pin a short demo on X.
+Free. (One-time $19 planned for gated build; currently free with full exports.)
 
 ## Stack
 
 Static HTML/CSS/JS.
 Deploy on Vercel team `release-forge`.
+Live: https://quietfour.vercel.app
 
 ## License
 
@@ -60,6 +56,8 @@ workinwithai-create.
 
 Lookahead scheduler on audio clock.
 Live mutable state.
-Exports targeted at exact grid, folded tail, 48 kHz 24-bit.
+Exports: OfflineAudioContext, exact grid length, folded tail, 48 kHz 24-bit stereo WAV, first downbeat at sample 0, peak ≤ -1 dBFS.
+MIDI multi-track (tempo + chairs).
 Samples pinned to SHA.
 No @main.
+User BPM/key persist in localStorage.
